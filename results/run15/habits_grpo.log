@@ -1,0 +1,17 @@
+{
+ "arm": "grpo",
+ "chats": 114,
+ "needs_insight_2": [
+  0.219,
+  0.149,
+  0.298
+ ],
+ "needs_insight_mean": 0.93,
+ "repetition": 0.356,
+ "coddling": 0.13,
+ "cold": [
+  0.298,
+  0.219,
+  0.386
+ ]
+}

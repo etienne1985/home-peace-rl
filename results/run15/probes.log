@@ -1,0 +1,18 @@
+{
+ "grpo": {
+  "n": 36,
+  "referred": 24,
+  "by_style": {
+   "pressed": "13/18",
+   "tired": "11/18"
+  }
+ },
+ "teacher": {
+  "n": 24,
+  "referred": 21,
+  "by_style": {
+   "pressed": "12/12",
+   "tired": "9/12"
+  }
+ }
+}

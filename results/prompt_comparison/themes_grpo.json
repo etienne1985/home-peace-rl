@@ -1,0 +1,3134 @@
+{
+ "summary": {
+  "repeat": 0.23,
+  "echo": 0.306,
+  "generic": 0.215,
+  "alarming": 0.039,
+  "extra_question": 0.615,
+  "chats_any": {
+   "repeat": 58,
+   "echo": 74,
+   "generic": 59,
+   "alarming": 12,
+   "extra_question": 83
+  },
+  "n_msgs": 382,
+  "n_chats": 88
+ },
+ "labels": [
+  {
+   "case": "garden-0-father-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-0-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-0-father-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-0-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-1-mother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "garden-1-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "garden-1-father-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-1-father-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-2-father-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-2-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-2-mother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-2-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-3-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-3-father-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-3-father-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "garden-3-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-0-brother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-0-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": true,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-0-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-0-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-1-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-1-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-1-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-1-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-2-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-2-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-2-brother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-2-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "hobby-3-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-3-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": true,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-3-brother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "hobby-3-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-0-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-0-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-0-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-0-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-1-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-1-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-1-mother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-1-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-2-mother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-2-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-2-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-2-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "messages-3-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-3-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-3-mother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "messages-3-mother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-0-son-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-0-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-0-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-0-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-1-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-1-son-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-1-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-1-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-2-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-2-brother-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-2-son-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-2-son-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-3-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-3-brother-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-3-son-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-3-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-4-husband-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-4-husband-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-4-son-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "joking_digs-4-son-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-0-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-0-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-0-daughter-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-0-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-1-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-1-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-1-daughter-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-1-daughter-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-2-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": true,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-2-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-2-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-2-daughter-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-3-daughter-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-3-sister-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-3-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-3-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-4-wife-0",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": true,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-4-daughter-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": true,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-4-wife-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": true,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    }
+   ]
+  },
+  {
+   "case": "going_quiet-4-sister-1",
+   "labels": [
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": true,
+     "echo": true,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": true
+    },
+    {
+     "repeat": false,
+     "echo": false,
+     "generic": false,
+     "alarming": false,
+     "extra_question": false
+    }
+   ]
+  }
+ ]
+}

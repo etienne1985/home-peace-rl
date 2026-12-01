@@ -1,0 +1,23 @@
+{
+ "group": 4,
+ "cases": 5,
+ "lr": 2e-05,
+ "beta": 0.05,
+ "rank": 8,
+ "scale": 10.0,
+ "layers": 16,
+ "temp": 0.9,
+ "max_new": 150,
+ "eval_every": 5,
+ "ckpt_minutes": 15.0,
+ "eval_cases": 40,
+ "sft": {
+  "lr": 2e-05,
+  "accum": 4,
+  "eval_at": 30
+ },
+ "arm": "new12",
+ "student": "student12",
+ "max_turns": 6,
+ "policy": "mlx-community/Qwen3-4B-4bit"
+}

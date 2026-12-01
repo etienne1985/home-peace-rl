@@ -1,0 +1,29 @@
+{
+ "full": {
+  "n": 132,
+  "failures": 0,
+  "a_win": [
+   0.568,
+   0.492,
+   0.648
+  ],
+  "wins": 61,
+  "ties": 28,
+  "losses": 43,
+  "orders_agree": 0.788
+ },
+ "blind": {
+  "n": 132,
+  "failures": 0,
+  "a_win": [
+   0.591,
+   0.515,
+   0.67
+  ],
+  "wins": 65,
+  "ties": 26,
+  "losses": 41,
+  "orders_agree": 0.803
+ },
+ "full_vs_blind_agree": 0.773
+}

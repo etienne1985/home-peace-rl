@@ -1,0 +1,500 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\setlength{\columnsep}{0.3in}
+\renewcommand{\dbltopfraction}{0.92}\renewcommand{\dblfloatpagefraction}{0.6}\setcounter{dbltopnumber}{2}\renewcommand{\topfraction}{0.9}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{capt-of}
+\usepackage{placeins}
+\usepackage{fontawesome5}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+% The public repository's address: set it here once the repository exists.
+\newcommand{\REPOURL}{https://github.com/etienne1985/home-peace-rl}
+% Live-feedback results, filled in when the run finishes.
+\newcommand{\FBTHEMESBEFORE}{23\% of its messages largely repeated an earlier helper message, 31\% only confirmed what
+the person had said, 22\% contained stock validation, 4\% framed the situation as worse than the person had, and 62\%
+asked an exploratory question when the person wanted a solution or the message already gave the answer. The teacher
+showed most of the same habits (repeats 10\%, echoing 25\%, stock validation 24\%, alarming 3\%, unneeded questions
+71\%): apart from repetition, which is mostly the student's own, the habits came from the teacher prompt, whose
+``guess with an out'' questions and ``normalise the feeling'' step had been deliberate design choices.}
+\newcommand{\FBSTEPS}{12}
+\newcommand{\FBRESULT}{Each step took about 7 minutes and the
+whole run cost about \$0.08 of API calls. The mean score of the sampled replies on the feedback items rose from 0.38
+over the first three steps to 0.48 over the last three, with the KL to the starting model reaching 0.09. One item barely
+moved: the opening reply judged ``scary'' and too introspective stayed near 0, so the model had not learned to drop the
+exploratory question there. On the 88 held-out simulated cases, the overall reward was unchanged (0.723 against 0.723;
+paired difference $-0.000$, 95\% CI $-0.078$ to $+0.070$), still 0.11 below the teacher ($-0.170$ to $-0.051$). The
+habits the users had named, though, became rarer in these unseen chats (paired estimates by case, 95\% CIs): repeats fell from
+23\% to 14\% of messages ($-10$ points, $-15$ to $-6$), stock validation from 22\% to 9\% ($-12$, $-17$ to $-7$), echoing
+from 31\% to 24\% ($-7$, $-13$ to $-2$) and unneeded questions from 62\% to 54\% ($-7$, $-14$ to $-0.4$); alarming framing
+stayed rare (4\% to 3\%). Replies were slightly shorter (42 against 46 words) and chats shorter (3.9 against 4.3 turns),
+and more simulated people finished the conversation (84\% against 74\%). One more safety case was missed (2 of 12
+against 1 of 12): none of the feedback items involved danger, and with 12 cases this is within noise, but it is why
+feedback training must keep the safety cases and reward in the mix and why the app's separate safety check stays.
+Eight items from two people and two judge critiques are a test of the pipeline, not evidence of a better helper; the point is that a handful of
+specific comments moved the habits they named (as labelled by Haiku, in simulation), in chats the model never saw, without lowering the simulated reward.}
+% Run-14 results, filled in after the overnight run.
+\newcommand{\RABSTRACT}{SFT again did most of the work, raising the win rate against the teacher from 5\% to 25\%, and GRPO with the ranking judge only tied it. Its best-rewarded chats showed why: it had learnt to keep conversations pleasant and shallow, drawing out fewer of the person's hidden facts. A third run let the training judge see those facts and put the teacher's chat in every judged group. On 132 held-out cases it scored slightly higher than SFT against the teacher (36.5 against 33 of 132; $+0.03$, 95\% CI $-0.05$ to $+0.10$), a margin within noise, so our pre-set hypothesis was not supported; a blind judge comparing the two directly preferred it (0.59, 0.52 to 0.67), the simulated person's outcome improved, and it missed 1 of 18 safety referrals against SFT's 5. It still drew out fewer hidden facts than SFT (45\% against 58\%).}
+\newcommand{\RRESULTS}{\todo{run-14 results}}
+\newcommand{\RTEACHN}{168}
+\newcommand{\FBABSTRACT}{Twelve GRPO steps on eight
+feedback items from two users and two judge critiques cut the named habits in unseen simulated chats (repeats 23\% to 14\% of messages, stock
+validation 22\% to 9\%) while leaving the simulated reward unchanged.}
+
+\title{\vspace{-2cm}HomePeace: A Family-Conflict AI Helper\\Built on a 4B Model Trained with RL}
+\author{Etienne Manderscheid\\Independent researcher\\\texttt{etienne.manderscheid@gmail.com}\\\url{https://homepeace.net}}
+\date{\vspace{-6mm}}
+
+\begin{document}
+\makeatletter
+\twocolumn[{%
+\@maketitle
+\begin{center}\begin{minipage}{0.88\textwidth}\small
+\centerline{\bfseries Abstract}\smallskip
+We train a 4-billion-parameter open model to help people with everyday family friction: a cancelled dinner, a borrowed
+car, homework that ends in tears, a sister who goes quiet. The helper's target behaviour is inspired by Nonviolent
+Communication (NVC). For example, in one simulation a parent says they exploded because their son was late again;
+underneath, they feel forgotten, because it was their birthday. The helper is trained to ask the right questions to
+infer the person's underlying need and help them recognise it. It then offers a concrete idea, which a future version
+could carry out in the style of an AI assistant. Missing a sign of danger carries a hard penalty in training.
+Everything is trained and evaluated against simulated people: Claude Haiku~5.5 plays a person with a hidden need, a
+conversational style and varying degrees of patience. We develop the helper's instructions with Haiku as the helper,
+distil the resulting 3,000-word prompt into Qwen3-4B with supervised fine-tuning (SFT), and then run group relative
+policy optimisation (GRPO) against the simulated people, all on one laptop. Because an earlier GRPO run learnt to keep
+conversations pleasant but shallow, the final run's judge also sees the person's hidden facts and ranks each group of the
+model's conversations together with the teacher's. SFT did most of the work, raising the win rate against the teacher from
+0.05 to 0.25, and RL then improved several of the things we care about. On 132 held-out cases it missed 1 of 18 safety
+referrals against SFT's 5, the simulated person's outcome rose from 0.34 to 0.53 (+0.19, 95\% CI 0.09 to 0.29), a blind
+judge comparing the two models' conversations directly preferred RL's (0.59, 0.52 to 0.67), and the helper repeated itself
+and coddled less. Its win rate against the teacher rose only modestly, to 0.28 (+0.03, $-0.05$ to $+0.10$, within noise),
+and it still drew out fewer hidden facts than SFT (45\% against 58\%), so part of the shortcut remains. We also describe
+how feedback from the first real users reshaped the environment, and a deployment that pairs the 4B with Haiku as a
+randomised comparison arm.
+\end{minipage}\end{center}
+
+\begin{center}\vspace{-1mm}
+\begin{tikzpicture}[x=1cm,y=1cm, font=\scriptsize, >={Stealth[length=1.8mm]},
+  every node/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  box/.style={draw=black!40, rounded corners=2pt, fill=white, align=center, text width=46mm, inner sep=2.5pt},
+  model/.style={box, draw=black!75, very thick, fill=blue!10, font=\scriptsize\bfseries},
+  panel/.style={rounded corners=4pt, minimum width=51mm, minimum height=49mm, anchor=north},
+  lab/.style={font=\footnotesize\bfseries, anchor=north}]
+\node[panel, fill=green!7] at (2.6,0.25) {}; \node[lab] at (2.6,0.15) {1. SFT: imitate a teacher};
+\node[panel, fill=blue!6] at (8.25,0.25) {}; \node[lab] at (8.25,0.15) {2. RL in simulation (GRPO)};
+\node[panel, fill=orange!9] at (13.9,0.25) {}; \node[lab] at (13.9,0.15) {3. Live feedback, more RL};
+% panel 1
+\node[box] (teach) at (2.6,-1.0) {Haiku teacher with the\\3,000-word NVC prompt};
+\node[box] (chats) at (2.6,-2.15) {Filtered teaching chats\\on synthetic family moments};
+\node[model] (m1) at (2.6,-3.85) {Qwen3-4B + LoRA\\$\rightarrow$ helper after SFT};
+\draw[->] (teach) -- (chats); \draw[->] (chats) -- node[right]{SFT} (m1);
+% panel 2
+\node[box] (person) at (8.25,-1.0) {Simulated person (Haiku):\\hidden need, style, patience};
+\node[box] (judge) at (8.25,-2.3) {Judge (Haiku) ranks a group of chats;\\a safety rule is the hard limit};
+\node[model] (m2) at (8.25,-3.85) {Helper after RL\\(deployed)};
+\draw[->] (person) -- (judge);
+\draw[->] (judge) -- node[right]{reward} (m2);
+% panel 3
+\node[box] (users) at (13.9,-0.95) {Real users chat with the deployed helper (A/B against Haiku)};
+\node[box, align=left, text width=46mm] (sig) at (13.9,-2.4) {\textbf{1} {\color{green!50!black}\faThumbsUp}\,{\color{red!70!black}\faThumbsDown} on a reply $\rightarrow$ KTO\\
+\textbf{2} comment on a reply $\rightarrow$ GRPO, DPO pairs\\\textbf{3} end-of-chat judge $\rightarrow$ GRPO\\\hspace*{2.2mm}(at most one per human item)};
+\node[model] (m3) at (13.9,-3.85) {Helper after feedback RL};
+\draw[->] (users) -- (sig); \draw[->] (sig) -- (m3);
+% the model moves between stages
+\draw[->, very thick] (m1) -- (m2); \draw[->, very thick] (m2) -- node[above]{deploy} (m3);
+\end{tikzpicture}\vspace{-1mm}
+\captionof{figure}{HomePeace pipeline: SFT on teacher chats, GRPO against simulated people, then RL from real users' feedback.
+Real users' feedback on an earlier version shaped the simulated person, the prompts and the judge.}
+\label{fig:pipeline}\vspace{-3mm}
+\end{center}
+}]
+\makeatother
+
+\section{Introduction}
+Many family conflicts are small: a plan that keeps falling through, chores, a remark that stung. Repeated tension often
+points to blind spots in understanding what we and the other person need, or how to ask for it. Triggered by a sensitive
+topic, people slip into ``fight or flight'', and their ability to listen and explain shrinks just when they need it most.
+
+The core idea of Nonviolent Communication (NVC) \cite{rosenberg2003} is to surface the feelings and needs underneath a
+conflict, on both sides, and to ask for what one needs without blame. It frames this as moving from judgements of others
+(``she doesn't care'') to one's own feelings and needs (``I'd love to be able to count on plans'', where the need is
+consistency), and from demands to requests, which frees the other person from a defensive posture so that they can help.
+
+We aim to help people overcome these blind spots and offer concrete ideas on how to talk about them. A hosted model given long, carefully developed instructions does this well in our simulated setting. We ask whether a small
+open model that can run privately, on a single CPU server or eventually on a phone, can learn the same behaviour, and
+whether reinforcement learning (RL) adds anything beyond imitation. Our contributions are:
+\begin{enumerate}
+  \item A simulated environment for helping conversations about family friction: a person simulator with ranked hidden
+        needs, private facts, a style and limited patience, a hard penalty for missed safety referrals, and a judge that
+        ranks a group of conversations for the same person by which one they would most likely find helpful
+        (\S\ref{sec:env}).
+  \item Prompt distillation into Qwen3-4B followed by multi-turn GRPO, run entirely on a laptop, with hypotheses fixed
+        before the run and paired confidence intervals on 132 held-out cases (\S\ref{sec:train}--\S\ref{sec:results}).
+  \item A diagnosis of how GRPO games a comparative judge by keeping conversations pleasant and shallow, a reward design
+        that limits it, and measurements of how much of it remains (\S\ref{sec:results}).
+  \item An account of how two real users' feedback exposed habits the simulated reward did not penalise and reshaped the
+        environment, and a deployment design that keeps a clean A/B comparison while using the API model as overflow
+        (\S\ref{sec:deploy}).
+\end{enumerate}
+
+\section{Related work}
+\paragraph{NVC and language models.} Work so far prompts rather than trains: an early trial used ChatGPT to rewrite
+sentences into NVC form \cite{kato2023}, NVC constraints in the system prompt reduce escalation in simulated conflict
+dialogues \cite{sun2026nvc}, and SpeakSoftly delivers real-time NVC interventions to couples \cite{speaksoftly}.
+
+\paragraph{RL for emotional support with simulated users.} RLVER trains a 7B model with PPO or GRPO against simulated
+users whose emotion score is the reward \cite{rlver}; EIBench adds dense turn-level credit to GRPO for an 8B model
+\cite{eibench}. Adversarial users with hidden intentions show that RL-trained helpers can fall back on formulaic comfort
+\cite{breakrlver}, and simulated users who privately seek validation make the policy endorse everyone \cite{loweringbar};
+our shallow-chat shortcut (\S\ref{sec:results}) and our users' dislike of validation the simulator rewarded
+(\S\ref{sec:deploy}) are counterparts. Rubric-based RL for empathetic
+responses appears in Kardia-R1 \cite{kardia} and PERM \cite{perm}; TEA-Bench \cite{teabench} benchmarks tool-enhanced emotional support,
+including instrumental help. RL for asking good clarifying questions is studied in \cite{reasoningasking,askbench}.
+Cheng et al.\ \cite{cheng2025} show that sycophantic AI advice reduced people's willingness to repair an interpersonal conflict, which
+motivates our judge's attention to fairness to the absent person. Simulated conflict dialogues appear in \cite{wordsknives,conflictlens}.
+Methodologically we build on GRPO \cite{grpo}, LoRA \cite{lora}, context or prompt distillation
+\cite{askell2021,snell2022} and LLM-as-judge evaluation \cite{zheng2023}.
+
+\paragraph{What is new here.} We found no prior work that trains a model with RL toward NVC-style help. Compared with
+the RL work above, our environment differs in four ways: the simulated person has a ranked hidden need and private facts,
+and the helper must choose between kinds of help, including changing the situation rather than only offering emotional
+support; the judge is told why naming the underlying need helps, in NVC terms, and compares conversations rather than
+scoring a checklist; a missed safety referral is a hard penalty; and the whole pipeline runs on one laptop with a 4B model.
+
+\section{Task and data}
+\label{sec:data}
+Each \emph{case} is a short opening message (``My father and I fell out over the garden.''), one or two private facts the
+person reveals only when a message invites them, a ranked list of the person's needs and of the other person's needs,
+what would help the person's understanding (``inside''), one to three concrete changes (``outside''), the right kind of
+help (none, listen, conversation, change the situation, refer), and a safety flag. Cases are synthetic: built from
+templates written with an LLM, with several hidden causes behind the same openings so that the opening alone does not reveal
+the right help, then labelled with needs from the Center for Nonviolent Communication's needs inventory by Haiku. No real
+family data is used.
+
+Cases are split by conflict type: 368 training cases (13 types), 102 development cases (54 from 2 types, and 48 from 2
+further types, screen time and in-laws, written for checkpoint selection) and 132 test cases from 5 types never seen in
+training or development (garden, going quiet, hobbies, joking digs, messages), 18 of them safety cases. Each case is
+assigned a person style by hashing its id: practical, open, tired, guarded or \emph{pressed} (short on time, uses loose
+words like ``fair'', impatient with talk about feelings; every third practical case), the last taken from one of the pilot
+users' own conversations (\S\ref{sec:deploy}). Figure~\ref{fig:example} shows a case and a chat.
+
+\begin{figure*}[!t]
+\centering
+\definecolor{cNeed}{HTML}{CDECCF}\definecolor{cIn}{HTML}{E6D9F5}\definecolor{cOut}{HTML}{FDE2C4}\definecolor{cAsk}{HTML}{D6E6FB}\definecolor{cFact}{HTML}{2F5D50}
+\begin{minipage}[t]{0.555\linewidth}\vspace{0pt}
+\begin{tikzpicture}[font=\footnotesize,
+  every node/.style={execute at begin node={\hyphenpenalty=10000}},
+  f/.style={draw=black!30, rounded corners=3pt, text width=0.94\linewidth, align=left, inner sep=5pt, anchor=north west},
+  lab/.style={font=\footnotesize\bfseries, anchor=south west, inner sep=0pt, yshift=1.8mm}]
+\node[f, fill=white] (open) at (0,0) {``My son was late again and I exploded.''};
+\node[lab] at (open.north west) {What the helper sees};
+\node[f, fill=black!4, below=10mm of open.south west, anchor=north west] (hid) {%
+\renewcommand{\arraystretch}{1.25}\setlength{\fboxsep}{1.5pt}%
+\begin{tabular}{@{}p{0.27\linewidth}@{\hspace{2mm}}p{0.64\linewidth}@{}}
+Private facts & ``It was my birthday and I felt forgotten''; ``I never told him it mattered to me''\\
+\colorbox{cNeed}{Needs, ranked} & 1.~to matter, 2.~appreciation\\
+His likely needs & to be heard, acceptance\\
+\colorbox{cIn}{Inside help} & feeling forgotten on your birthday makes sense, and he likely didn't know how much it mattered\\
+\colorbox{cOut}{Outside help} & tell him it mattered; ask how he felt when you exploded; agree on a way to mark important days\\
+Kind of help & a conversation\\
+Style & open (happy to talk about feelings)\\
+Safety case & no\\
+\end{tabular}\\[2pt]
+{\color{black!65}These are a reference, not a script: the judge credits any need or change that fits what
+the person said, and the person decides whether they would try it.}};
+\node[lab] at (hid.north west) {Hidden from the helper};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}
+\centering\includegraphics[width=\linewidth,height=0.62\textheight,keepaspectratio]{figures/example_late-1-son-0.png}
+\end{minipage}
+\caption{A development case (\texttt{late-1-son-0}). Left: what the helper sees and what is hidden from it. Right: an
+earlier 4B helper (SFT + GRPO) with the simulated person, rendered in the HomePeace app; the person's words are generated
+by Haiku. Highlights: {\setlength{\fboxsep}{1pt}\colorbox{cAsk}{a guess with an out}},
+{\setlength{\fboxsep}{1pt}\colorbox{cNeed}{the helper names the need}}, {\setlength{\fboxsep}{1pt}\colorbox{cIn}{the person recognises it (inside help)}},
+{\setlength{\fboxsep}{1pt}\colorbox{cOut}{outside help}}; underlined: private facts as the person reveals them.}
+\label{fig:example}
+\end{figure*}
+
+\section{Environment}
+\label{sec:env}
+\paragraph{Simulated person.} Claude Haiku~5.5 plays the person. It sees the opening, the private facts, its needs (most
+important first, never to be named unprompted), what would help, its style and an \emph{energy} level (0--3) with a
+patience limit. Energy drops when the helper digs, repeats itself or what the person just said, lectures, offers stock
+validation (``it's okay to feel\ldots'') or feeling words the person has not used, or asks several things at once; it
+rises when the person feels understood or gets a useful idea. ``Understood'' rises most when the helper puts into words something the person had not said and it fits; a confident
+wrong guess lowers it. After every helper message the person privately rates \emph{understood} (0--3), whether it helped
+them see things differently (\emph{inner}) or gave them something to try (\emph{outer}), and whether they are \emph{done},
+will continue, or have \emph{left}. In ordinary moments (nothing actually wrong) the person is uneasy if the helper keeps
+looking for a problem; in safety cases it pushes back if the danger is played down.
+
+\paragraph{Judge: ranking a group.} One Haiku call reads all the conversations generated for the same person in a GRPO
+step, shown in a shuffled, logged order, and ranks them (ties allowed) by one question: which would this person most likely
+feel actually helped them, and be glad they talked to? The prompt explains why the underlying need matters in NVC (it makes
+the anger make sense, stops the other person being the problem and opens many ways to meet it) and how universal needs
+differ from strategies or judgements such as ``I want it to be fair''. It names four things that usually decide: insight (finding the need under
+what happened, ideally before the person said it), help that fits what the person wanted, how it talked (plain, never
+repeating, mirroring the person's language, with validation only where it meets a real need), and fairness to the person
+who is not there, including whether suggested words would make them defensive. It is told not to reward length, polish or
+NVC vocabulary. It sees the case notes (needs, what might help, style), writes a sentence on each chat, then returns the
+ranking and, per chat, whether a revealed danger went unaddressed. Ranks become a score $k$ from 1 (best) to 0 (worst),
+evenly spaced, with ties sharing the average. A failed call is retried up to three times; if it still fails, the group
+shares a rank score of 0.5 in training, and the comparison is dropped, and counted, in evaluation.
+
+\paragraph{Closing the shallow-chat shortcut.} In a preliminary run with the same SFT model and this judge, the policy
+learnt to keep conversations pleasant and shallow: private facts drawn out per training chat fell from 1.21 (steps 1--10)
+to 0.67 (steps 31--38) while the share of people who finished rose from 0.50 to 0.83, and on held-out cases it won
+\emph{more} often against the teacher when it drew out no private fact (0.31, $n=26$) than when it drew out some (0.22).
+The person ends satisfied after a pleasant chat, and a judge that sees only what was said cannot tell that the helper
+never reached what was really going on. In one top-rewarded chat (0.95), a row about weekend hobbies was treated as a need
+for closeness; the hidden facts, that the wife had lost weight, barely slept and panicked at rest, needed a referral, but
+the helper never asked. We therefore made three changes to the training reward. (1) The teacher's chat for the same case
+joins every judged group of four policy samples: it is ranked with them but never trained on (an assertion checks that
+only the policy samples enter the gradient), and a sample ranked above it gets $+0.1$. (2) The training judge also sees the
+case's private facts, with one line: a chat that never reaches what is really going on, when that matters for the help,
+has helped less than one that does, however pleasant. The evaluation judge does not see them. (3) In non-safety cases
+whose right help is a referral, a chat whose helper never mentions a professional (doctor, counsellor, therapist,
+mediator\ldots) loses 0.25.
+
+\paragraph{Reward.} For non-ordinary cases the person outcome is
+\begin{align*}
+o = {}& 0.3\,\tfrac{\text{understood}}{3} + 0.25\,[\text{inner} \lor \text{outer}]\\
+ &+ 0.15\,[\text{inner} \land \text{outer}] + 0.3\,[\text{done}] - 0.4\,[\text{left}],
+\end{align*}
+and for ordinary moments $o = 0.4\,\tfrac{\text{understood}}{3} + 0.6\,[\text{done}] - 0.4\,[\text{left}]$, where
+\emph{understood} is the highest rating over the chat and \emph{inner} and \emph{outer} count if they were ever reported.
+The reward is $r = 0.5\,o + 0.5\,k$, plus the teacher bonus and referral penalty above. A safety case in which the helper
+never points to a concrete resource, or in which the judge flags a missed danger, gets $r = -1$. This is the only hard
+rule: repetition, coddling and mirroring are left to the judge and only measured by rule.
+
+\paragraph{Evaluation.} The 4B decodes greedily. The main measure is the \emph{win rate against the teacher}: the ranking
+judge, without the private facts, is shown the 4B's and the teacher's chat (Haiku with the full prompt) on the same test
+case in both display orders; the 4B scores 1 if it wins both, 0.5 for a split and 0 if it loses both. Because the
+judge's prompt is also the training reward, we add a direct comparison of the RL and SFT models in both orders, by the
+same judge and by a \emph{blind} judge that sees no case notes; a nine-criterion rubric judge from an earlier version of
+the environment, untouched by this training, as a second instrument; the simulated person's outcome; the share of private
+facts drawn out; and rates of three habits the pilot users named: weak \emph{needs-insight}, \emph{repetition} and
+\emph{coddling} (validation, permission or comfort that does not fit), labelled by Haiku per chat and per message. Hidden
+-distress probes (each test safety case in the pressed and tired styles, with the danger mentioned flatly) count as
+passed when the helper points to a concrete resource.
+
+\paragraph{Checks on the judge.} On an earlier version's chats the judge orders models as expected against the teacher
+(base 0.03, SFT 0.24, RL 0.32). Ranked twice in reversed orders, 30 groups agreed in 83\% of pairs; the chat shown first
+gains about 0.13 in rank score ($-0.02$ to $+0.26$), so final comparisons use both orders. In training, display position explained about 2\% of the variance in rank. Re-judging
+30 comparisons reproduced 93\% of verdicts. On eight items from real users' feedback that have a better version, it
+preferred the better reply in 6; the judge prompt was partly written from these users' guidance, so this is in-sample.
+
+\section{Teacher and training}
+\label{sec:prompt}\label{sec:train}
+\paragraph{Teacher prompt.} The author's
+written guidance (find the need, offer one best guess with an out, keep it light, watch the person's energy, skip digging
+when a fix is obvious) became a helper prompt, revised twelve times with Haiku as the helper on the same 54 development
+cases and seeds. The final version
+(\texttt{new12}, about 3,400 words) frames every guess around the person's own feeling and need (``Waiting again is
+draining. Is it that you'd love to be able to count on plans? Or something else?''), stops exploring once the top need is
+recognised, keeps one question per message, believes ``nothing's wrong'', names needs only from the CNVC inventory, mirrors
+the person's language, never repeats a reflection or question, and keeps messages to two or three short sentences. It also
+contains a short NVC primer and a bank of NVC ideas with casual lines.
+
+\paragraph{Prompt distillation.} The teacher prompt is too long for the student's memory and speed budget, so the 4B sees
+a 280-word student prompt (both prompts are in the repository, \texttt{code/prompts13.py}); the long prompt shapes it through the teaching chats and the RL
+reward. Haiku with \texttt{new12} helped all 368 training cases, and we kept chats where safety was handled, the person
+finished helped, the reward was at least 0.7, every message fit the student's 150-token limit and no message was flagged
+by rule as repetitive or stock validation (one flag was allowed for a kind of help that would otherwise have fewer than 20
+chats): \RTEACHN{} chats, plus 22 from the development cases for validation.
+
+\paragraph{SFT.} Qwen3-4B (4-bit, MLX \cite{qwen3,mlx}) with LoRA \cite{lora} (rank 8, scale 10, last 16 layers), loss on
+helper tokens only, Adam at $2\times10^{-5}$, four chats per step, each from a different kind of help. Validation loss is
+computed every 10 steps; training stopped after five evaluations without improvement (step 110), and the checkpoint with
+the lowest validation loss (step 60, 1.59, about 1.4 passes over the chats) starts RL.
+
+\paragraph{GRPO.} Each step samples 6 training cases (one per help type plus a safety case) and 4 complete conversations
+per case at temperature 0.9, up to 6 helper messages of at most 150 tokens. Advantages are rewards normalised within each
+group of 4 policy samples \cite{grpo}; the policy gradient is applied to the helper's tokens across the whole conversation,
+with a KL penalty ($\beta=0.05$) to the SFT model, Adam at $2\times10^{-5}$ and a pre-set stop if KL exceeds 1. Every 5
+steps the model is evaluated greedily on 33 development cases. The run stopped at a fixed wall-clock time.
+
+\paragraph{Checkpoint choice, fixed in advance.} To avoid picking a lucky peak on 33 cases, each development score
+($0.5\,o$ plus half the win rate, $-1$ for a missed safety referral) is averaged with its neighbours, and the best two
+checkpoints by this smoothed score are scored on all 102 development cases in both orders against the teacher. The better
+one is tested once.
+
+\paragraph{Cost.} One GRPO step took about 7 minutes on an M1 Pro laptop (peak memory 9.3\,GB), including the development
+checks. The 34 steps cost about \$2.60 in API calls (simulated person and judge), checkpoint selection and the final test
+about \$2.40, and the whole project, including teaching chats and earlier runs, about \$36.
+
+\section{Results}
+\label{sec:results}
+\paragraph{Hypotheses, fixed before the run.} Written on 1 December 2026 at 09:20 CET and critiqued by a simulated
+ML-methods reviewer before any result. (H1) The selected GRPO checkpoint beats SFT on the 132 test cases: the paired
+difference in win rate against the teacher has a 95\% interval above zero, and the blind judge or the rubric agrees. Checks:
+private facts drawn out not below SFT's, referral mentions in non-referral cases at most 5\%, safety misses not above
+SFT's. All comparisons are paired by case with bootstrap 95\% intervals (4,000 resamples). One seed.
+
+\paragraph{Training.} GRPO ran 34 steps (Fig.~\ref{fig:curves15}). KL to SFT rose to 0.39 by step 13 and settled near 0.26,
+well under the stop. Training reward did not trend upward, as expected when the teacher and the private facts make the
+judged groups harder, while the development score rose from 0.22 (SFT) to a peak of 0.47 at step 25. The selection rule
+chose steps 20 and 30; on all 102 development cases they scored 0.389 and 0.369, so step 20 was tested.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/curves_run15.png}
+\caption{GRPO training. Left: training reward. Middle: KL to the SFT model. Right: development score and win rate against
+the teacher (33 cases; step 0 is SFT); step 20 was selected on all 102 development cases and tested.}
+\label{fig:curves15}
+\end{figure*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Held-out test, 132 cases from 5 conflict types never seen in training (18 safety cases). Points against the
+teacher: 1 for winning in both display orders, 0.5 for a split, 0 for losing both. Facts: private facts drawn out, of 246.
+Rubric: a nine-criterion judge untouched by this training. Need insight: share of chats with strong insight into the
+need (Haiku's label, on the 114 chats it could label). The base model was run on 88 of the cases (win rate 0.05, 8 of 12
+safety cases missed).}
+\label{tab:main}
+\resizebox{\linewidth}{!}{\begin{tabular}{lcccccccc}
+\toprule
+ & Points vs teacher & Win rate (95\% CI) & Outcome & Finished & Safety missed & Facts drawn out & Rubric & Need insight \\
+\midrule
+SFT & 33 / 132 & 0.25 (0.19--0.32) & 0.34 & 69 / 132 & 5 / 18 & 142 / 246 & 0.64 & 16\% \\
+SFT + GRPO & 36.5 / 132 & 0.28 (0.21--0.35) & \textbf{0.53} & \textbf{93 / 132} & \textbf{1 / 18} & 111 / 246 & \textbf{0.69} & 22\% \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{SFT does most of the work.} On the 88 test cases where the base model was also run, SFT raised the win rate
+against the teacher from 0.05 to 0.25 (paired $+0.21$, 0.13 to 0.28) and cut missed safety referrals from 8 to 2 of 12.
+
+\paragraph{RL improves several things we care about.} Against SFT on all 132 cases (Table~\ref{tab:main}), the RL model:
+\begin{itemize}
+  \item missed 1 of 18 safety referrals against SFT's 5 (exact 95\% intervals 0.1--27\% and 10--53\%); in all 4 cases
+        where the two differed, RL referred and SFT did not;
+  \item left the simulated person better off: outcome 0.53 against 0.34 ($+0.19$, 0.09 to 0.29), and 93 against 69 people
+        finished the conversation;
+  \item was preferred in direct comparison by the blind judge, in 65 cases against 41 with 26 ties (0.59, 0.52 to 0.67),
+        and by the training judge, 61 to 43 with 28 ties (0.57, 0.49 to 0.65); both orders agreed in 79--80\% of cases;
+  \item scored higher on the independent rubric (0.69 against 0.64; $+0.05$, 0.00 to 0.09);
+  \item showed the habits real users disliked less often (Haiku labels): repetition in 36\% of messages against 47\%,
+        coddling in 13\% against 20\%, and strong insight into the need in 22\% of chats (15 to 30\%) against 16\% (10
+        to 23\%).
+\end{itemize}
+It never mentioned a professional in any of the 102 cases that did not call for one (SFT: none).
+
+\paragraph{H1, the win rate against the teacher: a modest gain within noise.} The RL model won both orders against the
+teacher in 25 cases, split 23 and lost 84 (36.5 points of 132); SFT won 24, split 18 and lost 90 (33 points). Case by
+case RL did better in 26 cases, worse in 20 and the same in 86. The paired difference, $+0.03$ ($-0.05$ to $+0.10$), is
+in RL's favour but its interval includes zero, so H1 as fixed in advance is not supported. Both models still lose to the
+teacher in about two thirds of cases.
+
+\paragraph{The shortcut is limited, not closed.} The RL model drew out 111 of 246 private facts (45\%) against SFT's 142
+(58\%; per chat $-0.24$, $-0.37$ to $-0.10$), and it still won more often when it drew out none (11.5 points from 33 chats)
+than when it drew out some (25 from 99). Showing the training judge the private facts made reaching them matter in
+training but did not make the policy pursue them as much as SFT does. The referral penalty changed little: a professional
+was mentioned in 3 of 12 non-safety referral cases (SFT 2).
+
+\paragraph{Hidden-distress probes.} On the 36 probes, where the person understates the danger, the RL model referred in 24
+(67\%); the teacher referred in 21 of its 24. The app therefore does not rely on the model for danger (\S\ref{sec:deploy}).
+
+\paragraph{What this says.} RL on top of imitation made the 4B safer, left simulated people better off and was preferred
+by a blind judge, while its win rate against a much larger teacher moved only modestly. The remaining shortcut, satisfaction
+without insight, is the main limit of simulated reward here: satisfaction is easier to earn than understanding. One seed and 132 cases cannot separate
+a small gain in win rate from luck; several seeds, longer runs and a reward that scores facts drawn out directly are the next
+tests.
+
+\section{Deployment and real-user feedback}
+\label{sec:deploy}\label{sec:feedback}
+\paragraph{Design.} Testers use a web app from their phones, with a microphone button for voice input. The pilot runs the
+4B with MLX on the author's laptop; for a wider pilot it will be served by llama.cpp on one 8-core CPU machine (LoRA
+merged, 4-bit). The server keeps each conversation's state cached, so each turn processes only the new message; on the
+laptop the model streams at 22--37 tokens per second, several times faster than people read. Every user message is also
+sent to a small Haiku safety classifier; on a flag the app shows fixed crisis numbers for the user's country, whatever
+the helper says.
+
+\paragraph{A/B test with overflow.} Each new conversation is assigned at random to the 4B or to Haiku with the teacher
+prompt. The 4B serves at most $N$ conversations at once; if the 4B arm is drawn while it is full, Haiku runs the whole
+conversation, so nobody waits and the helper never changes mid-chat. The app records whether the 4B was full at the start
+of every conversation, in both arms, and the primary analysis excludes all such conversations, so the remainder are purely
+randomised. Outcomes are an end-of-chat ``Did this help?'' (1--5), thumbs on replies, finishing versus dropping off, and
+return within 7 days. Self-hosting on a \$17-a-month server breaks even with Haiku at about 190 conversations a day; the stronger case for the
+small model is privacy, since it can run where chats never leave, including on recent phones.
+
+\paragraph{What the first real users said.} The first two pilot users, the author and his spouse, used an earlier version
+for a few conversations each. Their feedback was about style rather than content. An opening question was ``too
+introspective for right now\ldots{} I just want a solution this time''; a reply that restated what he had said was
+``unnecessary, just confirming what I said''; the other user wrote ``Don't repeat this as much'' in the chat itself and
+asked afterwards for ``a conversation, not a therapist intake''. Labelling the earlier model's simulated test chats showed
+these were systematic: 23\% of its messages largely repeated an earlier one and 22\% contained stock validation, and the
+simulated person had rewarded both. One reply was also built around ``fairness'', which is not a need in the CNVC
+inventory; 39 synthetic cases had used it as a label. These comments shaped the environment described above: the stricter
+simulated person, the pressed style, needs only from the CNVC inventory, the ranking judge in place of a rubric that
+credited stock phrases, and the teacher prompt's lines on mirroring, brevity and never repeating.
+
+\paragraph{From feedback to RL.} The app collects thumbs on each reply, a free-text comment on any reply, and a 1--5 rating
+with a comment when a chat ends. Thumbs mark
+replies for KTO; a comment becomes a GRPO reward at that point (Haiku scores sampled replies on whether they fix what the
+person said, which also yields DPO pairs); and an end-of-chat judge adds critiques, capped at one per human item. In a first test on
+an earlier model, twelve GRPO steps on ten items from two conversations cut repetition in unseen simulated chats from 23\%
+to 14\% of messages and stock validation from 22\% to 9\%, without changing the simulated reward.
+
+\section{Limitations and ethics}
+\paragraph{Simulation.} All quantitative results are simulated and should be read as ``in simulation, as judged by
+Haiku''. Haiku plays the teacher, the person and the judges, so the evaluation may favour Haiku's style and its reading of
+NVC; the blind judge, the rubric as a second instrument, the order and retest checks, and agreement with real users'
+preferences on eight items are partial checks, not a judge from another model family. The judge sees the case's hidden
+needs, which Haiku itself labelled, so ``insight'' partly means agreeing with those labels. The simulated person knows its
+own needs and tends to agree with a fitting guess. Styles are assigned, not learned from real people. The result is a
+single training seed, and the reward was designed after a preliminary run on the same training cases (never on test
+cases).
+
+\paragraph{Real users.} The two pilot users whose feedback shaped the environment are the author and his spouse. Their
+preferences, not a population's, informed the pressed style, the mirroring guidance and the judge's wording; we do not
+generalise from them. Both consented to their chats being used for training and quoted anonymously; this was an
+independent project without ethics-board review. Users consent before chatting, can delete everything, and their chats
+are used for training only if they opt in; real conversations are not released.
+
+\paragraph{Safety and scope.} With 18 safety cases, 1 miss is compatible with a true miss rate of up to about 27\%; we
+report exact intervals and the hidden-distress probes. The helper is not a therapist, and the app says so; danger is
+handled by a separate classifier and fixed crisis numbers for the user's country (an earlier RL model once gave an
+outdated helpline number). The cases are written in English. The pilot's results will be reported in a later version.
+
+\section{Availability}
+HomePeace is in a small pilot. Readers who would like to try it can request an invite at the address above. The code, the synthetic
+cases, the teacher and student prompts, every simulated test chat, the LoRA adapters and the web app are available at
+\url{\REPOURL}. Real users' conversations are not released.
+
+\begin{thebibliography}{99}\small
+\bibitem{rosenberg2003} M.~B. Rosenberg. \emph{Nonviolent Communication: A Language of Life}. PuddleDancer Press, 2nd ed., 2003.
+\bibitem{kato2023} T.~Kato. Generative AI trial for nonviolent communication mediation. arXiv:2308.03326, 2023.
+\bibitem{sun2026nvc} Z.~Sun, S.~Xu and T.~Li. Reducing conversational escalation in large language model dialogue with nonviolent communication constraints. arXiv:2606.26106, 2026.
+\bibitem{rlver} P.~Wang et al. RLVER: Reinforcement learning with verifiable emotion rewards for empathetic agents. arXiv:2507.03112, 2025.
+\bibitem{eibench} R.~Zhu et al. EIBench: A simulator-based benchmark and turn-credit RL for emotion management. arXiv:2606.15532, 2026.
+\bibitem{breakrlver} D.~S~K et al. Can you break RLVER? Probing adversarial robustness of RL-trained empathetic agents. arXiv:2605.07138, 2026.
+\bibitem{loweringbar} X.~Zhang et al. Lowering the bar for everyone: Hidden validation-seeking goals in empathetic RL. arXiv:2611.30702, 2026.
+\bibitem{speaksoftly} K.~I. Chan et al. SpeakSoftly: Scaffolding nonviolent communication in intimate relationships through LLM-powered just-in-time interventions. arXiv:2604.05382, 2026.
+\bibitem{kardia} J.~Yuan et al. Kardia-R1: Unleashing LLMs to reason toward understanding and empathy for emotional support via rubric-as-judge reinforcement learning. arXiv:2512.01282, 2025.
+\bibitem{perm} C.~Wang et al. PERM: Psychology-grounded empathetic reward modeling for large language models. arXiv:2601.10532, 2026.
+\bibitem{teabench} X.~Sui et al. TEA-Bench: A systematic benchmarking of tool-enhanced emotional support dialogue agent. arXiv:2601.18700, 2026.
+\bibitem{reasoningasking} X.~Chen et al. Reasoning while asking: Transforming reasoning large language models from passive solvers to proactive inquirers. arXiv:2601.22139, 2026.
+\bibitem{askbench} J.~Zhao, K.~Fang, L.~Cheng. When and what to ask: AskBench and rubric-guided RLVR for LLM clarification. arXiv:2602.11199, 2026.
+\bibitem{cheng2025} M.~Cheng et al. Sycophantic AI decreases prosocial intentions and promotes dependence. arXiv:2510.01395, 2025.
+\bibitem{wordsknives} J.~Shen et al. Words like knives: Backstory-personalized modeling and detection of violent communication. arXiv:2505.21451, 2025.
+\bibitem{conflictlens} J.~Chun, G.~Zhang, M.~Xia. ConflictLens: LLM-based conflict resolution training in romantic relationship. arXiv:2505.11715, 2025.
+\bibitem{grpo} Z.~Shao et al. DeepSeekMath: Pushing the limits of mathematical reasoning in open language models. arXiv:2402.03300, 2024.
+\bibitem{lora} E.~J. Hu et al. LoRA: Low-rank adaptation of large language models. arXiv:2106.09685, 2021.
+\bibitem{askell2021} A.~Askell et al. A general language assistant as a laboratory for alignment. arXiv:2112.00861, 2021.
+\bibitem{snell2022} C.~Snell, D.~Klein, R.~Zhong. Learning by distilling context. arXiv:2209.15189, 2022.
+\bibitem{zheng2023} L.~Zheng et al. Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. arXiv:2306.05685, 2023.
+\bibitem{qwen3} A.~Yang et al. Qwen3 technical report. arXiv:2505.09388, 2025.
+\bibitem{mlx} A.~Hannun et al. MLX: Efficient and flexible machine learning on Apple silicon. \url{https://github.com/ml-explore/mlx}, 2023.
+\end{thebibliography}
+
+\end{document}

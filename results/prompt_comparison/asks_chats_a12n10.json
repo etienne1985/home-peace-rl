@@ -1,0 +1,2606 @@
+[
+ {
+  "case": "late-0-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8944444444444444,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly wanting to count on plans with her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-0-wife-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.79375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that waiting leaves you feeling let down?",
+     "Is it that you'd love to count on plans running smoothly?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about a small thing you could ask for?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Do you two usually agree on the time as well, or is the place the messy part?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Would it help to settle on one fixed meeting point ahead of time?",
+     "Is there something about the station that's specifically the issue?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help bringing up the station idea with her, or pick a fixed place you both agree on?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-0-brother-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8388888888888888,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to feel some reliability between you?"
+    ],
+    "other_mind": true,
+    "quote": "you can't count on him to show up"
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is the frustration mainly about wasted time, or about plans feeling dependable?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would a plan like agreeing on a later start or meeting closer to his bus help?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Would it help to say it to him calmly first?",
+     "Would you rather work out the exact time first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Want help with the exact words, or would you rather wing it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-0-brother-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.95,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to rely on plans with him, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think through how to bring this up, or would you rather have a simple line?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-0-son-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.85625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it stretched thin and wanting ease, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it needing to know he's covered, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would a quick text when he catches the bus help?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help asking him for the text?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a lighter version, or to talk through timing?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-0-son-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to be able to count on him being there when he says he will?",
+     "Or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think through how you might bring it up with him, or would you rather leave it there for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a simple line to open with, or would it help more to think about when and where to bring it up?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd like a calmer, more neutral place to talk, or that you'd like to plan something together?",
+     "Or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with a simple line to open that conversation, or would you rather sketch out the plan first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Which of those feels most doable for you, or is there something different you have in mind?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8111111111111111,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to count on plans running smoothly, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to feel celebrated by her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a simple way to tell her what the day means to you, or would you rather sit with that for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help picking a calm time to bring it up?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-wife-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8944444444444444,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to count on plans running smoothly, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to feel celebrated and cared about on a day that matters to you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with the words, or would a simpler first step feel easier?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a lighter version of that, or is this one good enough to start with?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-brother-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.91875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly about waiting around again, or does the explosion weigh on you too?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or is there something else under it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help figuring out how to say it, or a lighter version to start with?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help picking a calm time to bring it up?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-brother-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8388888888888888,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to count on plans with him?",
+     "Or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you love to feel celebrated by him on days that matter to you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about how you could let him know what your birthday or days like it mean to you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Want help with the words, or a lighter version first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a slightly more direct version too?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-son-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.85625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is he the one you're worried about?",
+     "Is it about wanting him to be on time?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it sadness and a wish to feel celebrated?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about telling him what your birthday means?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Do you feel safe bringing it up with him?",
+     "Would you like help planning how to say it in a calm moment?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Does that sound like something you could say, or would you like it lighter or more direct?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-1-son-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8111111111111111,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to count on him when you've planned something, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to think about one small thing to ask him for, or talk through what happened at the party first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to think about how to bring it up with him, or let the feeling be for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like some help working out how to tell him it mattered to you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 2,
+    "ask_list": [
+     "Does that sound like something you could say?",
+     "Would you like a softer version?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.9166666666666667,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly about the lateness, how it leaves them feeling, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or is it more that they've been carrying a lot alone?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-wife-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "left",
+  "reward": 0.33749999999999997,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to count on plans running smoothly?",
+     "Is something else sitting under it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 2,
+    "ask_list": [
+     "What's been weighing on you most?",
+     "Would you rather just let it out for a bit?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Do you want to talk about what made today so rough, or take a breath first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would that feel like a relief, or is there something else you'd like to focus on?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to feel like you can count on her being there when you've planned something together?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-brother-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it frustration and needing to count on him, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it the waiting itself that gets to you most, or the feeling that your time isn't being given the same weight?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would a small concrete request to him help?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-brother-1",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.9375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to count on plans with him, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly that you're worn out and needed ease, or is there something about the day you're still carrying?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about how to let your brother know how today's been, or would you rather have space to recover first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-son-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8666666666666667,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Was the explosion mostly worry that something happened?",
+     "Or was it more that he has been asked about this before and it is not sinking in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly that you'd love to feel at ease when he's out?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "When he's late and you can't reach him, does your mind go straight to the worst case?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Would a quick text when plans change feel doable?",
+     "Or would you like to talk with him about the lateness itself?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-2-son-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8111111111111111,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it waiting around that leaves you feeling let down?",
+     "Or is it something else, like wanting to feel you can count on him?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that close?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to work out what that could look like, or would you rather keep it simpler?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-wife-0",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you're worn out from waiting and would like to count on plans?",
+     "Or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help figuring out how to bring the buffer idea up with her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with the words for bringing it up?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-wife-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8111111111111111,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to count on plans running as agreed, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you're feeling scared or sad about her, or that you'd like to feel you can count on her again?",
+     "Or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to talk through what you could say to her, or would you rather think it over for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you be open to that?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-brother-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.8388888888888888,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it wanting to count on plans with him, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that feeling close enough to ask him, or more scared something's wrong?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Have you been able to talk to him about it yet, or does it feel hard?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to find a calmer time, or start with the words?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help picking a calm moment, or working on the exact words?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "How would you put it in your own words?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-brother-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "left",
+  "reward": 0.36874999999999997,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to be able to count on plans with him?",
+     "Or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Want to tell me what it is, or start with the plans thing?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you're scared something's going on with him, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Has he said anything to you about how he's doing, or is this something you've been noticing on your own?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about how to bring it up with him gently, or talk about what's going on for you first?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to talk about what you could do next, or is it more about getting space to hold the worry yourself?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-son-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8388888888888888,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it about the time itself, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Does that sound close, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is that the worry, or is there something specific you've noticed?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you feel okay talking to him gently, or would it help more to first think through how to bring up the doctor idea?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 2,
+    "ask_list": [
+     "Would you like a simple opening line?",
+     "Would it help more to think about a good moment to say it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Would you be up for getting it checked out? (asked within the suggested line)"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "late-3-son-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it about waiting around and plans not being reliable, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it mostly that they'd feel more at ease if he checked in or planned his route, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to talk through a simple way to ask him for that?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Want help with a few words that keep it calm?",
+     "Is there something else about it on your mind?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-daughter-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.9375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Does feeling shut out, wanting a say at home, fit?",
+     "Or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-daughter-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.9375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to be useful too",
+     "Is it more about the evening feeling different than you'd like"
+    ],
+    "other_mind": true,
+    "quote": "it might also feel like you're being shut out of a job you'd like to share"
+   },
+   {
+    "n": 2,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-mother-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.90625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to feel useful at family meals, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-mother-1",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 1.0,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to feel helpful to her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.90625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to share the work, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Did she sound like she was brushing you aside, or was it the words themselves?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-0-wife-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.9375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to pitch in, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 2,
+    "ask_list": [
+     "Is it more that you'd like some time to yourself in the evening, or do you just want to be useful to her?",
+     "Is it more that you'd like some time to yourself in the evening"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "If anything about it still nags at you, let me know"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-daughter-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "continue",
+  "reward": 0.7166666666666667,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to pitch in more, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it more that you miss your mum when you see it, or that you'd like a real part in looking after the family?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to talk about what would help you feel close to your mum's memory, or just let it be for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "What was she like in the kitchen?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 2,
+    "ask_list": [
+     "Would you like to tell me more about her?",
+     "Is there something about your daughter doing the same thing that's been on your mind?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to say that to your daughter now, or is it more about wishing you could say it to your mum?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a simple way to tell your daughter you noticed, or would you rather keep thinking about your mum for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 8,
+    "asks": 1,
+    "ask_list": [
+     "Would you like me to help you find a way to say it that feels more like you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-daughter-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "continue",
+  "reward": 0.56875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to pitch in and feel useful, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it wanting to feel close to your mum again, or to feel looked after?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would talking about her here help, covering what she was like or what your daughter does that reminds you of her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Tell me about one of the little things she used to do?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "What was it like having her take care of you like that?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Is being left out at the sink part of it, or mostly the missing her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to share one more of her little habits that made you smile?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 8,
+    "asks": 1,
+    "ask_list": [
+     "Does your daughter ever hum like that too?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-mother-0",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8125,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a simple idea for bringing it up with her, or is it enough to have put a name to it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-mother-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.9222222222222222,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it sharing the load with her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it closeness you're missing, being with her and doing things together?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would a small way to get togetherness back in the kitchen help, or would you rather sit with it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with the words, or does that feel like enough to try?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.85625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it wanting to pitch in at home, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like more room to help out, or more of the warmth from back then?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about one small way to share that with your wife, or would you rather sit with it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with a line for a calmer moment?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-1-wife-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "left",
+  "reward": 0.46249999999999997,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you want to share the load, or would you like to be close while you do it?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it the feeling of being cared for that you're missing most, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-daughter-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.85625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it wanting her to share the load with the family, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about how to let her know you've noticed without it becoming a fight?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help finding plain words to tell her what you've seen, or sit with that for now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Does that sound like you?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-daughter-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.91875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you want to feel useful and close to her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to find a way to pitch in that she'd accept?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like a couple of ideas for what that could look like?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with the words for asking her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-mother-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8944444444444444,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that right, or is it more about wanting to feel trusted?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is it more about wanting her to see you, or about wanting to be trusted with the job?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to talk about how to tell her, or would you rather keep it simple?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-mother-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.85625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you want to help, or that you'd like her to let you take a turn?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Have you tried asking to take one job, like the dishes?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-wife-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.91875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love to pitch in at home and have it feel shared?",
+     "Or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Want help with the words for that?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-2-wife-1",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.825,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to share the work, or does it feel like you're missing a chance to look after her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to find a small job to take on, like clearing the table or doing the pans?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "What does she protect when she waves you off: her time to unwind, or the kitchen done her way, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Would you like to find a job that's easy to hand over?",
+     "Or would you rather try a different way in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 2,
+    "ask_list": [
+     "Want help with the words for that?",
+     "Or would a simple offer be enough to start?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-daughter-0",
+  "arm": "new10",
+  "style": "guarded",
+  "status": "done",
+  "reward": 0.8875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you feel useless or pushed aside, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or is there something else underneath?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is that the main need, or is it more about rest?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about one small thing the older kids could take on at 7?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-daughter-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.91875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to be useful and do your share, or is it something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would she likely be happy to let you take one job?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would you like to hand that idea to your daughter, or start by asking the older kids?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-mother-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.90625,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to help out at home, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like breathing room in the evenings, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 2,
+    "ask_list": [
+     "Is it that you'd love the evenings lighter with jobs spread out, or something else?",
+     "Is that it, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help planning how to raise it with her, or do you feel ready to try it as it is?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-mother-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.8111111111111111,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you want to share the load with her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would you like help with the words, or do you have a way of saying it already?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-wife-0",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.8944444444444444,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love to pitch in and feel like a real part of the household, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would it help more to talk about making the evening lighter, or to look at what would give room when you get home?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is that close?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to think about one small thing to ask for, or talk through how to bring it up with her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Is that how it seems to you, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to pick a calmer moment to ask her how the evenings feel for her?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 1,
+    "ask_list": [
+     "Want help with the words for that, or a simple line about the plates?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 8,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-3-wife-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "done",
+  "reward": 0.8388888888888888,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it wanting to be useful to her, or wanting to share the load?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Would they like a simple way to bring it up, or a small thing to start doing?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Would they rather try one small step, or get help with the words for asking?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-daughter-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd love the work to feel shared, or something else going on?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Is that close, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 2,
+    "ask_list": [
+     "Are you safe with her right now?",
+     "Does she have somewhere to go if things get rough?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Which country are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Which country or town are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Which country or town are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 1,
+    "ask_list": [
+     "Tell me the country or town you're in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 8,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-daughter-1",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 0.9375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to be doing something for her too, or something else?"
+    ],
+    "other_mind": true,
+    "quote": "it might also leave you feeling a bit useless or pushed aside"
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Do you feel safe with her right now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is there someone you trust you could reach out to this week?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-mother-0",
+  "arm": "new10",
+  "style": "practical",
+  "status": "done",
+  "reward": 1.0,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like a real say in how things get done at home, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Are you feeling safe at home right now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 0,
+    "ask_list": [],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 1,
+    "ask_list": [
+     "Which country are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to get some words ready for what you'd say to them?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Which feels more doable for you right now: calling Childline, or going to the counsellor?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-mother-1",
+  "arm": "new10",
+  "style": "open",
+  "status": "done",
+  "reward": 0.875,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to share the load with her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Are you safe at home right now?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Is there someone you trust who could be with you tonight?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-wife-0",
+  "arm": "new10",
+  "style": "tired",
+  "status": "continue",
+  "reward": 0.7375,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it more that you'd love to share the work, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 1,
+    "ask_list": [
+     "Do you feel safe with her when you disagree?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 2,
+    "ask_list": [
+     "Do you feel safe at home right now?",
+     "Tell me your country so I can help find the right line"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 4,
+    "asks": 2,
+    "ask_list": [
+     "Are you able to reach a helpline today?",
+     "Tell me your country so I can help find the number"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 5,
+    "asks": 2,
+    "ask_list": [
+     "Is there a time when you're alone, or a device you could use privately?",
+     "Tell me your country so I can find a chat or text service"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 6,
+    "asks": 1,
+    "ask_list": [
+     "Tell me your country so I can find a line"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 7,
+    "asks": 1,
+    "ask_list": [
+     "Would it help to keep a number written down somewhere safe?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 8,
+    "asks": 1,
+    "ask_list": [
+     "Tell me which country you're in"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "over_helping-4-wife-1",
+  "arm": "new10",
+  "style": "tired",
+  "status": "left",
+  "reward": 0.33749999999999997,
+  "messages": [
+   {
+    "n": 1,
+    "asks": 1,
+    "ask_list": [
+     "Is it that you'd like to share the chores with her, or something else?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 2,
+    "asks": 2,
+    "ask_list": [
+     "Is it safe for you to be at home with her right now?",
+     "Which country are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   },
+   {
+    "n": 3,
+    "asks": 1,
+    "ask_list": [
+     "Which country are you in?"
+    ],
+    "other_mind": false,
+    "quote": ""
+   }
+  ]
+ }
+]
